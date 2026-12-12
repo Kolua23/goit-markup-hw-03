@@ -6,10 +6,9 @@ justify-content: flex-start;
 flex-direction: column;
 gap: 10px;
 }
-.portfolio {
 
-}
 .potrfolio-h2 {
+    margin-bottom: 72px;
 font-weight: 700;
 font-size: 36px;
 line-height: 1.11111;
@@ -19,20 +18,20 @@ color: #2e2f42;
 }
 .project-list{
     display: flex;
-    justify-content: center;
     flex-wrap: wrap;
     gap: 24px;
-}
-.media {
-}
-.project-cart {
-
+    padding: 0;
+    margin: 0;
+    list-style: none;
 }
 .banking-app {
 font-weight: 500;
 font-size: 20px;
 line-height: 1.2;
 letter-spacing: 0.02em;
+}
+.project-cart{
+    display: block;
 }
 .portfolio-p{
     font-size: 16px;

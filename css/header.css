@@ -1,32 +1,33 @@
 .header .container {
     display: flex;
     align-items: center;
-    justify-content: space-around;
-  margin: 0 auto;
-  padding: 0 15px;
-       max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 15px;
+    max-width: 1440px;
 }
-.header{
-border-bottom: 1px solid #e7e9fc;
-width: 1440px;
-height: 72px;
+
+.header {
+    border-bottom: 1px solid #e7e9fc;
+
 }
+
 .main-ul {
-display: flex;
-gap :40px;
-margin: 0;
-padding: 0;
-list-style: nono;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    list-style: nono;
 }
 
 .main-a-link {
     display: block;
     padding: 24px 0;
-font-weight: 500;
-font-size: 16px;
-line-height: 1.5;
-letter-spacing: 0.02em;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
 }
+
 .main-a-link:hover,
 .main-a-link:focus,
 .email a:hover,
@@ -35,8 +36,9 @@ letter-spacing: 0.02em;
 .phone a:focus {
     color: #404bbf;
 }
-.adress{
-    margin-left: 0;
+
+.adress {
+    margin-left: auto;
 }
 
 .adress-ul {
@@ -47,15 +49,17 @@ letter-spacing: 0.02em;
     padding: 0;
     list-style: none;
 }
+
 .email {
-font-size: 16px;
-line-height: 1.5;
-letter-spacing: 0.02em;
-color: #434455;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
 }
+
 .phone {
-font-size: 16px;
-line-height: 1.5;
-letter-spacing: 0.02em;
-color: #434455;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
 }
