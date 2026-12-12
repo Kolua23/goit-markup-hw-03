@@ -1,4 +1,4 @@
-.portfolio-wrapper .container{
+.portfolio .container{
        width: 1440px;
 display: flex;
 align-items: center;
@@ -7,7 +7,7 @@ flex-direction: column;
 gap: 10px;
 }
 .portfolio {
-    gap: 72px;
+
 }
 .potrfolio-h2 {
 font-weight: 700;

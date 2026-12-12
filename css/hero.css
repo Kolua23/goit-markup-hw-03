@@ -3,7 +3,7 @@
 background: #2e2f42;
 
 }
-.hero-wrapper .container{
+.hero .container{
        width: 1440px;
 display: flex;
 align-items: center;
@@ -30,6 +30,7 @@ align-items: center;
 justify-content: center;
 flex-direction: row;
 gap: 0;
+border: none;
     border-radius: 4px;
 padding-block: 16px;
 padding-inline: 32px;

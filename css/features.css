@@ -1,4 +1,4 @@
-.features-wrapper .containet{
+.features .containet{
     width: 1440px;
 display: flex;
 align-items: flex-start;
@@ -15,21 +15,22 @@ letter-spacing: 0.02em;
 }
 .features-ul {
     display: flex;
-    justify-content: space-between;
-    gap: 8px;
+    /* justify-content: space-between; */
+    gap: 24px;
 }
 .features-ul-link {
     width: 264px;
-    height: 104px;
 
 }
 .features-h3 {
+    padding: 8px;
 font-weight: 500;
 font-size: 20px;
 line-height: 1.2;
 letter-spacing: 0.02em;
 }
 .feateres-p {
+    padding: 8px;
 font-size: 16px;
 line-height: 1.5;
 letter-spacing: 0.02em;

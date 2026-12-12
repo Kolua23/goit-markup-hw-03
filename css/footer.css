@@ -1,9 +1,10 @@
 .footer {
 background-color: #2e2f42;
+
 }
 .footer .container{
-    /* display: flex; */
-    width: 1440px;
+    display: flex;
+   max-width: 1440px;
 align-items: center;
 justify-content: flex-start;
 flex-direction: column;
@@ -12,7 +13,6 @@ gap: 0;
 
 .left {
     width: 264px;
-height: 105px;
 max-width: 264px;
 font-size: 16px;
 line-height: 1.5;
