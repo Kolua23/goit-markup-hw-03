@@ -1,6 +1,14 @@
 
 .hero {
 background: #2e2f42;
+
+}
+.hero-wrapper .container{
+display: flex;
+align-items: center;
+justify-content: flex-start;
+flex-direction: column;
+gap: 0;
 }
 .hero-h1 {
 font-weight: 700;
@@ -16,6 +24,10 @@ color: #fff;
 }
 
 .hero-btn {
+    border-radius: 4px;
+padding-block: 16px;
+padding-inline: 32px;
+
  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 background: #4d5ae5;
 font-weight: 500;

@@ -1,13 +1,22 @@
-.header {
-
+.header .container {
+    display: flex;
+    align-items: flex-start;
+    /* justify-content: center; */
+    align-items: center;
+    /* gap: 100px; */
+    
 }
-
+.header{
+border-bottom: 1px solid #e7e9fc;
+width: 1440px;
+height: 72px;
+}
 .main-ul {
-
+display: flex;
+align-items: start;
+gap :24px;
 }
 .main-li-link{
-
-
 }
 .main-a-link {
 font-weight: 500;
@@ -26,6 +35,9 @@ letter-spacing: 0.02em;
 .adress {
 }
 .adress-ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
 .email {
 font-size: 16px;

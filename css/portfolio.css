@@ -1,4 +1,12 @@
+.portfolio-wrapper .container{
+display: flex;
+align-items: center;
+justify-content: flex-start;
+flex-direction: column;
+gap: 10px;
+}
 .portfolio {
+    gap: 72px;
 }
 .potrfolio-h2 {
 font-weight: 700;
@@ -8,7 +16,11 @@ letter-spacing: 0.02em;
 text-align: center;
 color: #2e2f42;
 }
-.project-list {
+.project-list{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
 }
 .media {
 }

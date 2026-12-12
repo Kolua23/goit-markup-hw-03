@@ -1,6 +1,17 @@
-.team {
+.temp-wrapper .container{
+    display: flex;
+align-items: center;
+justify-content: flex-start;
+flex-direction: column;
+gap: 0;
+}
+.team{
 
 background: #f4f4fd;
+}
+.team-ul{
+    display: flex;
+    gap: 24px;
 }
 .team-h2 {
 font-weight: 700;
@@ -12,6 +23,9 @@ text-align: center;
 .team-link{
  box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
 background: #fff;
+border-radius: 0 0 4px 4px;
+width: 264px;
+height: 380px;
 }
 .name {
 font-weight: 500;
