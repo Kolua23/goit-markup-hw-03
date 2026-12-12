@@ -5,7 +5,7 @@ background-color: #2e2f42;
 .footer .container{
     display: flex;
    max-width: 1440px;
-align-items: center;
+/* align-items: center; */
 justify-content: flex-start;
 flex-direction: column;
 gap: 0;
