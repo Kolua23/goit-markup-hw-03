@@ -1,18 +1,19 @@
 .hero {
     background: #2e2f42;
-
+padding-top: 188px;
+padding-bottom: 188px;
 }
 
 .hero .container {
-    width: 1440px;
     display: flex;
     align-items: center;
-    justify-content: flex-start;
     flex-direction: column;
     gap: 0;
 }
 
 .hero-h1 {
+    max-width: 496px;
+    text-align: center;
     font-weight: 700;
     font-size: 56px;
     line-height: 1.07143;
