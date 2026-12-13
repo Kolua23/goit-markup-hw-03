@@ -11,14 +11,18 @@
 
     background: #f4f4fd;
 }
+
 .temp-img {
-    display: block;
+    /* display: block; */
 }
 
-
-.temp-info {
+.project-infoo {
     padding: 32px 16px;
+    border: 1px solid #e7e9fc;
+    border-top: 0;
 }
+
+.temp-info {}
 
 .team-ul {
     display: flex;
@@ -29,7 +33,7 @@
 }
 
 .team-h2 {
-    margin-top: 72px;
+    margin-bottom: 72px;
     font-weight: 700;
     font-size: 36px;
     line-height: 1.11111;
@@ -45,6 +49,7 @@
 }
 
 .name {
+    margin-top: 8px;
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
@@ -53,6 +58,7 @@
 }
 
 .position {
+    margin-top: 0;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
